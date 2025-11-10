@@ -21,4 +21,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "Practica_5"
 include(":app")
+include(":app")
+include(":app")
  
